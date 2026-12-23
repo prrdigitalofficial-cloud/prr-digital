@@ -325,3 +325,4 @@ a, button, input, select, textarea {
   .services { grid-template-columns: 1fr; }
 }
 .header.menu-open { backdrop-filter: none; background: var(--ink); }
+.nav__list a.btn--primary { color: var(--ink); }
